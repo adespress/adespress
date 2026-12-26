@@ -1,0 +1,32 @@
+{
+  "id": "./revel.html",
+  "name": "REVEL - Delta Sector",
+  "short_name": "REVEL",
+  "description": "An open-world retro sci-fi space combat simulation and social RPG aboard the TFN Revel 8.",
+  "start_url": "./revel.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#03081b",
+  "background_color": "#03081b",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
