@@ -1,0 +1,103 @@
+{
+  "visualStyleBible": {
+    "artStyle": "16-bit retro VGA pixel art from a 1990s PC sci-fi space combat adventure game, crisp chunky pixels, hand-dithered shading, rich dark industrial VGA palette of gunmetal steel, rusty brown, warm amber lighting, and cyan/green CRT glow, atmospheric shadows, no readable text or watermarks",
+    "carrierArchitecture": "TFN Revel 8 military carrier interior with heavy riveted octagonal dark-steel bulkhead framing, industrial metal grating floors, exposed conduits, warm amber overhead strip lights, and small glowing cyan status panels",
+    "carrierExterior": "TFN Revel 8 Terran carrier — long jagged weathered gunmetal-grey hull with recessed glowing amber launch-bay openings, bridge tower, and comms arrays",
+    "carrierDamagedOverlay": "visible scorched plasma hull scars, flickering emergency amber lights, welding repair sparks, and patched steel bulkhead plating aboard the battle-damaged TFN Revel 8"
+  },
+  "humanShips": {
+    "Dart": {
+      "class": "Dart-Class Light Fighter",
+      "sector": 1,
+      "specs": "High speed, paper-thin shields, dual laser cannons.",
+      "context": "Starting ship (Sector 1, Missions 1-4). Agile and twitchy, unforgiving of hits.",
+      "visualExterior": "razor-sleek needle-nosed delta-wing light interceptor, brushed gunmetal-grey hull with faded Terran orange-amber wingtip stripes, twin underslung laser cannon barrels, compact twin cyan-blue ion thruster nozzles",
+      "visualCockpit": "tight bubble canopy with thin dark-steel struts, glowing amber and green CRT radar scope on the lower dashboard, crisp cyan targeting reticle, compact analog flight stick"
+    },
+    "Lancer": {
+      "class": "Lancer-Class Medium Fighter",
+      "sector": 2,
+      "specs": "Balanced shields and armor, heavier inertia on braking thrusters.",
+      "context": "Workhorse of the fleet (Sector 2, Missions 5-8). Chief Ortiz briefs the pilot on its drift.",
+      "visualExterior": "muscular twin-boom swept-wing medium space fighter, weathered olive-slate and dark steel armor plating with gold squadron trim bands, dual wing-root laser cannons, underwing torpedo pods, broad twin cyan-white engine thrusters",
+      "visualCockpit": "reinforced angular armored canopy frame with sloped side struts, dual cool-blue and amber tactical CRT displays, heavier twin-lever flight console"
+    },
+    "Vanguard": {
+      "class": "Vanguard-Class Heavy Fighter",
+      "sector": 3,
+      "specs": "Heavy plating, rear turret, heavy forward guns, slower turn rate.",
+      "context": "Built to trade punches with Zee heavy hitters (Sector 3, Missions 9-11).",
+      "visualExterior": "broad-shouldered heavily armored wedge-hulled heavy gunship, thick bolted dark-iron armor plates with weathered yellow-amber hazard stripes, dorsal rear defensive turret pod, quad forward heavy cannons, four large orange-amber drive thrusters",
+      "visualCockpit": "bunker-like thick-framed armored canopy with narrow reinforced viewports, deep crimson and amber heavy weapons displays and rear-turret radar monitor"
+    },
+    "Longbow": {
+      "class": "Longbow-Class Bomber",
+      "sector": 2,
+      "specs": "Massive torpedo payload, sluggish hull, requires fighter escort.",
+      "context": "The 'Ship Killer' — mission-specific craft flown in Mission 6 ('The Torpedo Run').",
+      "visualExterior": "bulky twin-fuselage heavy torpedo bomber, industrial gunmetal and burnt-orange hull plating, recessed ventral torpedo bay doors, wide heavy engine nacelles glowing warm amber",
+      "visualCockpit": "wide dual-seat armored greenhouse bomber canopy, prominent glowing green-and-amber torpedo lock-on oscilloscope and bomb-sight reticle"
+    },
+    "Skipper": {
+      "class": "Skipper-Class Exploration Shuttle",
+      "sector": 1,
+      "specs": "Unarmed short-range planetary shore-leave shuttle.",
+      "context": "Used for planetary landings and anomalies (including Sector 2 Shore Leave).",
+      "visualExterior": "compact boxy Terran utility landing shuttle, weathered off-white and burnt-orange hull panels, folding hydraulic landing skids, bright forward landing floodlights, unarmed",
+      "visualCockpit": "wide curved panoramic shuttle observation windshield, cyan planetary scanner monitors and atmospheric gauges"
+    }
+  },
+  "enemyFleet": {
+    "Thumper": {
+      "type": "Zee Scout",
+      "specs": "Fast, erratic flight patterns. Hard to hit.",
+      "visualDesign": "agile curved insectoid-simian AngZee scout craft, dark charcoal-bronze carapace hull with jagged forward wing blades and sputtering magenta-red plasma thrusters"
+    },
+    "Smasher": {
+      "type": "Zee Heavy",
+      "specs": "Heavily armored assault craft firing seeking plasma bolts. Never joust head-on.",
+      "visualDesign": "hulking hunched gorilla-shouldered AngZee heavy fighter, thick pitted gunmetal-and-rust-red armor plates, twin oversized forward plasma cannons glowing angry orange-crimson"
+    },
+    "Silverback": {
+      "type": "Zee Capital Ship",
+      "specs": "Massive carrier bristling with overlapping flak cannons.",
+      "visualDesign": "colossal brutalist dark-iron AngZee capital dreadnought with jagged spine ribs, glowing crimson ventral fighter launch bays, and erupting orange flak cannon bursts"
+    },
+    "Howler": {
+      "type": "Zee Ace Interceptor",
+      "specs": "Elite high-performance fighters with crimson-painted hulls.",
+      "visualDesign": "predatory swept-forward crimson-painted AngZee elite interceptor with jagged bone-white war-paint streaks and roaring crimson-white plasma exhausts"
+    }
+  },
+  "enemyAces": {
+    "Ghost-Walker": {
+      "sector": 2,
+      "mission": 7,
+      "ship": "Stealth-cloaked Zee Scout",
+      "tactic": "Ambush hunter. Appears on radar only when firing; vulnerable to Manual 'Stick & Rudder' visual tracking.",
+      "visualDesign": "pitch-black razor-angled stealth AngZee scout shimmering with eerie translucent violet-cyan cloaking distortion ripples, firing sudden pale-purple plasma bolts from deep shadow"
+    },
+    "Red-Fang": {
+      "sector": 3,
+      "mission": 11,
+      "ship": "Painted red 'Howler' Interceptor",
+      "tactic": "Predatory duelist. Targets the wingman with the lowest Rel score first ('The link is weak').",
+      "visualDesign": "battle-scarred blood-crimson Howler interceptor with jagged white fang war-paint across the nose cone, twin fierce red engine plumes, and aggressive swept-forward blades"
+    },
+    "The Monolith": {
+      "sector": 4,
+      "mission": 14,
+      "ship": "Heavily modified 'Smasher' / Zee Flagship assault dreadnought with layered shielding",
+      "tactic": "Flies straight at the player in a lethal game of chicken. Extremely hard to kill.",
+      "visualDesign": "mountainous obsidian-and-crimson AngZee assault flagship dreadnought wrapped in crackling amber-red layered energy shields with a cavernous glowing core trench"
+    }
+  },
+  "zeePhilosophy": {
+    "name": "The Apex Doctrine",
+    "culture": "Hyper-Darwinian, male-dominated, aggressively playful warrior society viewing war as the ultimate sport.",
+    "vibe": "They fight with manic joy—screeching, laughing, and banging on their cockpits over open comms.",
+    "organization": "Brutal internal competition bred superior tech and rigid hierarchy under a dictator known only as 'The Prime.'",
+    "conflict": "They believe they are the galaxy's only true sentient predators and are genuinely surprised by humanity's resistance.",
+    "mirror": "An extreme reflection of humanity's past—conquest, ego, and zero-sum domination—without Earth's Syntropic empathy. They want submission, not peace."
+  }
+}
